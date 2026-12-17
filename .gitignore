@@ -1,0 +1,7 @@
+*.ko
+*.o
+*.mod*
+*.cmd
+*.order
+*.symvers
+.tmp_versions/
